@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<brokers>
+	<broker name="openctp-7x24">
+		<tradechannel>
+			<interface>Interfaces/TTS/TTSTradeChannel.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30001</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/TTS/TTSDatafeed.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30011</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="openctp-仿真">
+		<tradechannel>
+			<interface>Interfaces/TTS/TTSTradeChannel.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30002</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/CTP/CTPDatafeed.dll</interface>
+			<server>Addresses=tcp://180.169.112.54:42213</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="openctp-VIP仿真">
+		<tradechannel>
+			<interface>Interfaces/TTS/TTSTradeChannel.dll</interface>
+			<server>Addresses=tcp://vip.openctp.cn:30003</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/CTP/CTPDatafeed.dll</interface>
+			<server>Addresses=tcp://180.169.112.54:42213</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="上期技术-SimNow-7x24">
+		<tradechannel>
+			<interface>Interfaces/CTP/CTPTradeChannel.dll</interface>
+			<server>Addresses=tcp://182.254.243.31:40001;BrokerID=9999;AuthCode=0000000000000000;AppID=simnow_client_test;UserProductInfo=TickTrader</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/CTP/CTPDatafeed.dll</interface>
+			<server>Addresses=tcp://182.254.243.31:40011</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="上期技术-SimNow-仿真">
+		<tradechannel>
+			<interface>Interfaces/CTP/CTPTradeChannel.dll</interface>
+			<server>Addresses=tcp://182.254.243.31:30001,tcp://182.254.243.31:30002,tcp://182.254.243.31:30003;BrokerID=9999;AuthCode=0000000000000000;AppID=simnow_client_test;UserProductInfo=TickTrader</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/CTP/CTPDatafeed.dll</interface>
+			<server>Addresses=tcp://182.254.243.31:30011,tcp://182.254.243.31:30012,tcp://182.254.243.31:30013;BrokerID=9999;UserProductInfo=TickTrader</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="华鑫全创-N视界-股票-7x24">
+		<tradechannel>
+			<interface>Interfaces/TORA/TORATradeChannel.dll</interface>
+			<server>Addresses=tcp://210.14.72.16:9500;BrokerID=;AuthCode=;AppID=;UserProductInfo=TickTrader</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/TORA/TORADatafeed.dll</interface>
+			<server>Addresses=tcp://210.14.72.16:9402</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="华鑫全创-N视界-股票-仿真">
+		<tradechannel>
+			<interface>Interfaces/TORA/TORATradeChannel.dll</interface>
+			<server>Addresses=tcp://210.14.72.21:4400;BrokerID=;AuthCode=;AppID=;UserProductInfo=TickTrader</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/TORA/TORADatafeed.dll</interface>
+			<server>Addresses=tcp://210.14.72.21:4402</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>Addresses=tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+	<broker name="华鑫全创-N视界-期货-仿真">
+		<tradechannel>
+			<interface>Interfaces/CTP/CTPTradeChannel.dll</interface>
+			<server>Addresses=tcp://210.14.72.12:4600;BrokerID=10010;AuthCode=;AppID=;UserProductInfo=TickTrader</server>
+		</tradechannel>
+		<datafeed>
+			<interface>Interfaces/CTP/CTPDatafeed.dll</interface>
+			<server>Addresses=tcp://210.14.72.12:4602;BrokerID=10010;UserProductInfo=TickTrader</server>
+		</datafeed>
+		<datacenter>
+			<interface>Interfaces/TTS/TTSDataCenter.dll</interface>
+			<server>tcp://trading.openctp.cn:30021</server>
+		</datacenter>
+	</broker>
+</brokers>

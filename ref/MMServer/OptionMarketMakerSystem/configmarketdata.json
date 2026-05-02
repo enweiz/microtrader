@@ -1,0 +1,65 @@
+{
+  "hqsources": 
+  [
+    {
+      "enable": "false",
+      "sourceid": 1,
+      "sourcename": "MQ",
+      "addr": "failover:(tcp://10.101.237.131:61616)",
+      "port": 61616,
+      "username": "",
+      "password": "",
+      "topic": "quotahq",
+      "subsmktdata": "true",
+      "subsrfq": "false"
+    },
+    {
+      "enable": "true",
+      "sourceid": 2,
+      "sourcename": "CTP",
+      "addr": "tcp://61.186.254.137:33435",
+      "port": 33435,
+      "username": "66668888",
+      "password": "123456",
+      "topic": "",
+      "subsmktdata": "true",
+      "subsrfq": "true"
+    },
+    {
+      "enable": "false",
+      "sourceid": 4,
+      "sourcename": "Esunny",
+      "addr": "10.124.254.168",
+      "port": 6767,
+      "username": "66668888",
+      "password": "123456",
+      "topic": "",
+      "subsmktdata": "true",
+      "subsrfq": "false"
+    },
+    {
+      "enable": "false",
+      "sourceid": 8,
+      "sourcename": "DFITCLevel2",
+      "addr": "tcp://10.7.20.196:30986",
+      "port": 30986,
+      "username": "jiantouzhengquan",
+      "password": "jiantouzhengquan",
+      "topic": "",
+      "subsmktdata": "true",
+      "subsrfq": "false"
+    },
+    {
+      "enable":"false",
+      "sourceid":16,
+      "sourcename":"tcpshm",
+      "addr":"127.0.0.1",
+      "port":9009,
+      "username": "jiantouzhengquan",
+      "password": "jiantouzhengquan",
+      "topic":"tcp",
+      "subsmktdata": "true",
+      "subsrfq": "false"
+    }
+  ]
+}

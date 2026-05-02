@@ -1,0 +1,16 @@
+Dependencies/
+Output/
+build/
+JavaLib/
+*.orig
+*.log
+/OptionMarketMakerSystem.sln
+/StrategyDll
+/OptionMarketMakerSystem/Debug
+/OptionMarketMakerSystem/x64
+/OptionMarketMakerSystem/OptionMarketMakerSystem.vcxproj.user
+/.vs/OptionMarketMakerSystem/v15
+/OptionMarketMakerSystem/OptionMarketMakerSystem.vcxproj.filters
+/OptionMarketMakerSystem/OptionMarketMakerSystem.vcxproj
+*.bak
+/Message

@@ -1,0 +1,340 @@
+{
+
+  "market_making_product": {
+    "ZCE": "MA,RM,SF",
+    "DCE": "eb,eg,j,jm,rr,v"
+  },
+
+  "ZCE": {
+    "MA": [
+      {
+        "symbol": "MA012",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 0,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "MA101",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 0,
+        "net_position_limit": 25,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "MA102",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 1,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "MA103",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 2,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "MA104",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 3,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      }
+    ],
+    "RM": [
+      {
+        "symbol": "RM011",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      }
+    ],
+    "SF": [
+      {
+        "symbol": "SF011",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "SF012",
+        "requried_time": 60,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      }
+    ]
+  },
+  "DCE": {
+    "eb": [
+      {
+        "symbol": "eb2010",
+        "requried_time": 70,
+        "requried_spread": 7,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "eb2011",
+        "requried_time": 70,
+        "requried_spread": 7,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 10,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "eb2012",
+        "requried_time": 70,
+        "requried_spread": 7,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      }
+    ],
+    "eg": [
+      {
+        "symbol": "eg2010",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 10,
+        "close_to_expiration": 0,
+        "net_position_limit": 5,
+        "pnl_limit": -50000
+      },
+      {
+        "symbol": "eg2101",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 10,
+        "close_to_expiration": 0,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "eg2102",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 10,
+        "hedged_position_hold": 735,
+        "close_to_expiration": 1,
+        "net_position_limit": 15,
+        "pnl_limit": -15000
+      },
+      {
+        "symbol": "eg2103",
+        "requried_time": 70,
+        "requried_spread": 6,
+        "required_qty": 10,
+        "hedged_position_hold": 470,
+        "close_to_expiration": 2,
+        "net_position_limit": 10,
+        "pnl_limit": -8000
+      },
+      {
+        "symbol": "eg2104",
+        "requried_time": 70,
+        "requried_spread": 7,
+        "required_qty": 5,
+        "hedged_position_hold": 520,
+        "close_to_expiration": 3,
+        "net_position_limit": 10,
+        "pnl_limit": -20000
+      }
+    ],
+    "j": [
+      {
+        "symbol": "j2101",
+        "requried_time": 70,
+        "requried_spread": 6,
+        "required_qty": 3,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 10,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "j2011",
+        "requried_time": 70,
+        "requried_spread": 6,
+        "required_qty": 3,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 10,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "j2102",
+        "requried_time": 70,
+        "requried_spread": 6,
+        "required_qty": 3,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 10,
+        "net_position_limit": 15,
+        "pnl_limit": -2000
+      },
+      {
+        "symbol": "j2103",
+        "requried_time": 70,
+        "requried_spread": 6,
+        "required_qty": 3,
+        "hedged_position_hold": 15,
+        "close_to_expiration": 10,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      }
+    ],
+    "jm": [
+      {
+        "symbol": "jm2010",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "jm2011",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "jm2012",
+        "requried_time": 70,
+        "requried_spread": 5,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      }
+    ],
+    "rr": [
+      {
+        "symbol": "rr2010",
+        "requried_time": 70,
+        "requried_spread": 4,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "rr2011",
+        "requried_time": 70,
+        "requried_spread": 4,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "rr2012",
+        "requried_time": 70,
+        "requried_spread": 4,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "rr2101",
+        "requried_time": 70,
+        "requried_spread": 4,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 15,
+        "pnl_limit": -5000
+      }
+    ],
+    "v": [
+      {
+        "symbol": "v2011",
+        "requried_time": 70,
+        "requried_spread": 3,
+        "required_qty": 10,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "v2101",
+        "requried_time": 70,
+        "requried_spread": 3,
+        "required_qty": 10,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "v2102",
+        "requried_time": 70,
+        "requried_spread": 3,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      },
+      {
+        "symbol": "v2103",
+        "requried_time": 70,
+        "requried_spread": 3,
+        "required_qty": 5,
+        "hedged_position_hold": 20,
+        "close_to_expiration": 10,
+        "net_position_limit": 5,
+        "pnl_limit": -5000
+      }
+    ]
+  }
+}

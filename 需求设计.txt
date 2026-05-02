@@ -1,0 +1,272 @@
+基于澄清要求，以下是对整个交易系统框架的**最终修订版总结**，
+特别强调了 **Windows + VS Code 开发**、**Catch2 测试**、**独立 CLI 进程**和**全 SQLite 启动配置**。
+
+---
+
+## 一、总体架构
+
+- **分层**：服务层（System）、应用层（Apps），两者均为一组独立 Windows 进程。
+- **核心通信**：共享内存（实时数据赛道），Redis（状态缓存、配置热通知），SQLite（配置唯一权威源），DolphinDB（历史持久化）。
+
+所有进程启动参数均从 SQLite 数据库读取，不再依赖 JSON 文件。Manager 统一加载全局配置，并通过共享内存或命令行参数传递给其他进程。
+
+---
+
+## 二、进程清单与职责
+
+### 服务层（System）
+| 进程 | 主要职责 |
+|------|----------|
+| **策略管理服务 (Manager.exe)** | 加载 SQLite 配置，创建共享内存区；启动、监控、停止策略进程；路由数据与订单；接受 CLI 指令 |
+| **行情接入服务 (MDSrv.exe)** | 连接 CTP 行情，写入共享内存行情快照（SoA） |
+| **交易接入服务 (TDSrv.exe)** | 连接 CTP 交易，处理订单请求，推送回报 |
+| **行情回放服务 (PlaybackSrv.exe)** | 从 DolphinDB 读取历史数据，送至共享内存 |
+| **仿真交易服务 (SimSrv.exe)** | 虚拟撮合，提供模拟交易通道 |
+| **策略回测服务 (BacktestSrv.exe)** | 驱动策略 DLL，输出绩效 |
+
+### 应用层（Apps）
+- 每个策略编译为独立 `.exe`，由 Manager 启动并监控。策略仅依赖共享内存和 Redis，可随时热插拔。
+
+### 管理层
+- **CLI 工具 (Cli.exe)**：独立进程，直接操作 SQLite 并发布 Redis 通知，实现启停策略、修改配置、查询状态。
+- **Streamlit 管理面板**：独立 Python 进程，提供 Web GUI，同样操作 SQLite/Redis。
+
+---
+
+## 三、技术栈与环境（重点调整）
+
+- **开发平台**：Windows 10/11，使用 **VS Code** 作为主编辑器，配合 MSVC 编译器（通过 CMake + Visual Studio Build Tools）。
+- **语言**：C++17/20（所有服务与策略），Python 3（GUI 管理）。
+- **构建系统**：CMake，可生成 Ninja 或 VS 解决方案，无缝集成 VS Code。
+- **测试框架**：**Catch2**（取代之前的 Google Test），所有测试代码以 `.cpp` 文件形式与源码同置或被独立构建。
+- **日志**：spdlog 异步文件日志，按日滚动，定期清理。
+- **持久化**：
+  - SQLite（配置、合约、分红拆股等）
+  - Redis（状态缓存、参数热更）
+  - DolphinDB（历史行情、订单、成交、结算）
+- **IPC**：共享内存（自定义 SoA + 无锁队列）、Redis（pub/sub）。
+
+---
+
+## 四、全 SQLite 启动配置机制
+
+- **唯一配置源**：`system_config.db`（SQLite 文件），包含所有系统参数：
+  - 共享内存名称、大小
+  - 各服务的监听管道名或 Redis 频道
+  - CTP 登录信息（经加密）
+  - 默认日志级别与保留期
+  - 预加载策略列表及初始参数
+- **Manager 启动**：无任何命令行参数，直接读取数据库。随后根据配置创建共享内存，并按需启动其他服务进程（通过 `CreateProcess` 传递必要的句柄或名称）。
+- **策略启动**：Manager 从 `strategies` 表读取策略的类型、参数、订阅合约等，拼装命令行参数后启动策略 `.exe`。策略进程启动时不再访问数据库，所有运行时信息来自命令行或共享内存。
+- **配置热更新**：CLI/GUI 修改 SQLite 并发布 Redis 通知，Manager 监听到后立即重载对应配置并刷新运行时状态。
+
+---
+
+## 五、独立 CLI 进程设计
+
+- **Cli.exe**：控制台程序，提供命令交互界面，通过 SQLite 和 Redis 与系统交互。
+- 支持命令示例：
+  - `cli launch GridStrategy` → 向 SQLite 插入一条策略记录，状态设为 `pending_launch`，并 Redis 通知 Manager 启动。
+  - `cli stop GridStrategy` → 更新状态为 `stopping`，Manager 自动处理。
+  - `cli show status` → 查询 Redis 中服务/策略状态并格式化输出。
+  - `cli set-config md.broker_id 9999` → 更新 SQLite 配置，通知重载。
+- CLI 自身不持有任何实时数据，所有操作均为离线式数据库更改，完美隔离。
+
+---
+
+## 六、测试驱动开发（Catch2）
+
+- **测试结构**：
+  - `tests/` 目录，与各模块对应。
+  - 全部使用 Catch2 的 `TEST_CASE`/`SECTION` 编写。
+- **覆盖范围**：
+  - 单元测试：共享内存读写、无锁队列、Tick 解析、订单管理、策略基类逻辑。
+  - 集成测试：Mock 行情/交易实现，通过继承抽象接口注入，验证策略完整生命周期。
+- **Mock 支持**：所有 CTP 依赖项、共享内存段均可被模拟，在无外部环境下可运行。
+- **构建开关**：CMake 选项 `ENABLE_TESTS=ON` 编译测试可执行文件，集成 CI（如 GitHub Actions 或本地 `nmake test`）。
+
+---
+
+## 七、架构图（最终）
+
+```
+┌──────────────────────────────────┐
+│           应用层 (策略)           │
+│  DualMA.exe   Grid.exe   ...     │ 热插拔，独立进程
+└────────────┬─────────────────────┘
+             │ 共享内存 + Redis 通知
+┌────────────▼─────────────────────────────────────┐
+│                   服务层 (System)                 │
+│  ┌────────────────────┐                          │
+│  │ 策略管理服务 (Manager) │ ← 读 SQLite 配置      │
+│  └────────────────────┘                          │
+│  ┌────────┐ ┌────────┐ ┌────────┐ ┌──────────┐ │
+│  │行情接入│ │交易接入│ │回放服务│ │回测/仿真 │ │
+│  └────────┘ └────────┘ └────────┘ └──────────┘ │
+└─────────────────────────────────────────────────┘
+        │                │
+   Redic/通知     SQLite (配置)   DolphinDB (历史)
+        │                │
+  ┌─────┴─────┐   ┌─────┴──────┐
+  │  CLI 工具  │   │ Streamlit GUI │
+  │ (独立进程) │   │  (独立 Python) │
+  └───────────┘   └────────────┘
+```
+
+---
+
+## 八、功能需求确认
+
+1. **行情与交易接入**：CTP 封装，SoA 共享内存。
+2. **热插拔策略**：进程级隔离，动态启停。
+3. **全配置化**：SQLite 管理所有启动与运行时参数。
+4. **独立 CLI 与 Web GUI**：安全控制平面。
+5. **测试驱动**：Catch2 单元与集成测试覆盖。
+6. **日志轮转**：spdlog 异步文件，自动清理。
+7. **多资产组合**：实时持仓与资金计算，后续扩展希腊字母等。
+
+---
+将 Redis 替换为 DolphinDB 共享流数据表完全可行，并能进一步简化 Windows 部署，减少组件依赖。以下为调整后的架构更新。
+
+---
+
+## 一、核心变更：移除 Redis，由 DolphinDB 流表承接消息与状态缓存
+
+### 1.1 变更原因
+- 简化技术栈：只需 DolphinDB、SQLite、共享内存，无须额外维护 Redis 实例。
+- DolphinDB 流表支持发布/订阅语义，且可通过 API 在 C++ 中高效订阅，足够替代 Redis 的控制消息功能。
+- Windows 下 DolphinDB 是统一的数据服务，流表延迟低（本地网络 <1ms），满足配置命令、状态同步等非极速路径需求。
+
+### 1.2 职责迁移
+| 原 Redis 职责 | 新实现方式 |
+|--------------|------------|
+| 配置热更新通知 | DolphinDB 流表 `config_changes`，Manager 订阅 |
+| 策略启停命令 | DolphinDB 流表 `strategy_commands`，Manager 订阅 |
+| 服务/策略状态缓存 | DolphinDB 键值流表或普通内存表 `service_status`、`strategy_status`，定期刷新 |
+| 策略参数热更新 | DolphinDB 流表 `param_updates`，Manager 转发或策略直接订阅（可选） |
+| 实时持仓/账户查询 | **不迁移**，仍由共享内存直接提供，极致速度；DolphinDB 只存结算后版本 |
+
+---
+
+## 二、DolphinDB 流表设计
+
+在 DolphinDB 中创建如下共享流表（`streamTable`），用于跨进程消息传递。
+
+### 2.1 config_changes
+```sql
+share streamTable(100:0, `timestamp`action`key`value`source,
+                  [TIMESTAMP, SYMBOL, SYMBOL, STRING, SYMBOL]) as config_changes
+```
+- 发布者：CLI 工具、Streamlit GUI
+- 订阅者：Manager
+- 动作：`update`、`reload` 等。
+
+### 2.2 strategy_commands
+```sql
+share streamTable(100:0, `timestamp`command`strategy_name`params,
+                  [TIMESTAMP, SYMBOL, SYMBOL, STRING]) as strategy_commands
+```
+- 命令：`launch`、`stop`、`restart`
+- Manager 订阅，执行对应策略进程操作。
+
+### 2.3 param_updates
+```sql
+share streamTable(100:0, `timestamp`strategy_name`param_name`new_value,
+                  [TIMESTAMP, SYMBOL, SYMBOL, STRING]) as param_updates
+```
+- 策略进程可订阅此表，直接应用参数更新；或由 Manager 通过共享内存控制区通知，简化策略实现。
+
+### 2.4 service_status
+```sql
+share streamTable(50:0, `timestamp`service_name`status`extra,
+                  [TIMESTAMP, SYMBOL, SYMBOL, STRING]) as service_status
+```
+- 各服务定期写入心跳（如每2秒），Manager 和监控界面订阅以获取实时状态。
+
+### 2.5 strategy_status
+```sql
+share streamTable(100:0, `timestamp`strategy_name`status`pid`uptime,
+                  [TIMESTAMP, SYMBOL, SYMBOL, INT, LONG]) as strategy_status
+```
+- Manager 负责写入策略进程状态变更，供 CLI/GUI 查询。
+
+> 以上流表通过 `enableTableShareAndPersistence` 可按需持久化，初期仅作为内存流表使用，避免 IO 开销。
+
+---
+
+## 三、架构与数据流更新
+
+### 3.1 总体架构图（调整后）
+```
+┌──────────────────────────────┐
+│       应用层 (策略进程)        │
+│  DualMA.exe  Grid.exe  ...   │
+└──────────────┬───────────────┘
+               │ 共享内存 (行情/订单)  读取共享内存控制区
+               │                  可选订阅 DolphinDB 流表 (参数更新)
+┌──────────────▼─────────────────────────────────┐
+│               服务层 (System)                    │
+│  ┌──────────────────────┐                      │
+│  │ 策略管理服务 (Manager) │ ─ 订阅 DolphinDB 流表 │
+│  └──────────────────────┘   (命令、配置、状态)   │
+│  行情接入、交易接入、回放等                      │
+└──────────────┬──────────────────────────────────┘
+               │ 共享内存    DolphinDB (流表 + 历史)
+               │            写流表/查询
+    ┌──────────┴──────────┐
+    │   CLI 工具 (独立)    │ 写 SQLite + 流表
+    │   Streamlit GUI     │
+    └─────────────────────┘
+```
+- 所有控制类消息通过 DolphinDB 流表路由，保留共享内存作为超低延迟数据通道。
+- SQLite 仍是配置唯一权威源，CLI/GUI 修改配置后写入 SQLite，同时向 DolphinDB 流表发送通知；Manager 收到通知后重新加载 SQLite 中对应配置节。
+
+### 3.2 关键流程示例
+1. **配置热更新**  
+   CLI → 修改 SQLite → 向 DolphinDB `config_changes` 发送 `(now(), "update", "md.broker_id", "9999", "cli")` → Manager 订阅线程收到 → 重读 SQLite 配置 → 更新共享内存控制区 → 完成。
+
+2. **策略启动**  
+   CLI → 向 SQLite 插入策略记录（状态=pending） → 向 `strategy_commands` 发送 `(now(), "launch", "Grid_01", "{...}")` → Manager 收到 → 读取 SQLite 策略参数 → 创建子进程。
+
+3. **策略参数热更新**  
+   CLI → 更新 SQLite 策略参数字段 → 向 `param_updates` 发送消息 → 策略进程若订阅可直接接收；否则 Manager 接收后通过共享内存控制区的策略私有段通知策略。
+
+4. **状态监控**  
+   Manager 定时向 `service_status` 和 `strategy_status` 写入最新状态。GUI 查询这两个流表或内存表展示。
+
+---
+
+## 四、技术栈与依赖简化
+
+- **移除 Redis**，不再需要任何 Redis 客户端库 (`hiredis`/`redis-plus-plus`)。
+- **新增 DolphinDB C++ API 使用**：用于订阅流表、写入流表。 DolphinDB 的 C++ API 已成熟，支持 Windows。
+- 其余不变：  
+  - C++17, VS Code + CMake + MSVC  
+  - Catch2 测试  
+  - 共享内存 (Windows File Mapping)  
+  - SQLite  
+  - spdlog  
+  - CTP API
+
+---
+
+## 五、优势与注意事项
+
+### 优势
+- **单一数据后端**：DolphinDB 同时承担历史持久化、消息总线和状态缓存，降低运维复杂度。
+- **开发友好**：Windows 下仅需安装 DolphinDB （绿色免安装），无需额外配置 Redis。
+- **性能满足**：控制消息对延迟要求低于行情/交易通路，DolphinDB 流表在本地回环网络下可提供 ≤1ms 的端到端延迟，完全满足管理需求。
+- **查询能力**：状态表可直接用 SQL 查询，GUI 开发更简便。
+
+### 注意事项
+- **DolphinDB License**：需确认使用的版本允许流表及所需 API，社区版通常够用。
+- **心跳加载**：Manager 和各服务应具备重连机制，DolphinDB 服务短暂中断时能自动恢复订阅。
+- **不用于极速路径**：共享内存仍然是行情和订单的唯一载体，流表绝不可用于 Tick 或交易确认。
+
+---
+
+## 六、最终总结
+
+架构调整后，系统仅由 SQLite（配置）、DolphinDB（持久化 + 消息/状态）、共享内存（实时数据总线）三大数据组件构成，完全消除了对 Redis 的依赖。
+所有进程间协调均通过 DolphinDB 流表完成，简化了 Windows 部署和开发栈，同时保持原设计的高性能、隔离性及可测试性。该方案已充分平衡实时性、
+可靠性和维护成本，可直接指导后续实现。此设计已完全匹配你最新的开发环境与工具链要求，可立即作为项目的实施蓝图。

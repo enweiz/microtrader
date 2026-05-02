@@ -1,0 +1,1 @@
+ALTER TABLE trades ADD COLUMN penalty_trade NUMERIC default 0;

@@ -1,0 +1,75 @@
+{
+  "tradeapis": [
+    {
+      "enable": "false",
+      "apiid": 1,
+      "apiname": "ftdc",
+      "path_of_local_files": "",
+      "ip_address_of_trade_front": "tcp://61.186.254.137:33433",
+      "ip_address_of_market_front": "tcp://61.186.254.137:33435",
+      "investor_id": "66668888",
+      "password": "123456",
+      "company_id": "6666",
+      "product_info": "POTS_OMM",
+      "auth_code": "833RH54SS0A51XXO",
+      "app_id": "client_POTS_1.2.0"
+    },
+    {
+      "enable": "false",
+      "apiid": 2,
+      "apiname": "esunny",
+      "apiauthcode": "",
+      "authcode": "833RH54SS0A51XXO",
+      "appid": "client_POTS_1.2.0",
+      "server_ip": "10.124.254.168",
+      "trade_port": 6868,
+      "quote_port": 6767,
+      "username": "66668888",
+      "password": "123456",
+      "key_operation_log_path": "./EsunnyKeyLog",
+      "log_path": "./EsunnyLog"
+    },
+    {
+      "enable": "false",
+      "apiid": 4,
+      "apiname": "rootnet",
+      "opt_mode": "X8",
+      "option_account_id": "100023500009",
+      "option_account_password": "666666",
+      "stock_account_id": "000023500009",
+      "stock_account_password": "666666",
+      "reg_id": "D890763947",
+      "password": "666666",
+      "opt_id": "09531"
+    },
+    {
+      "enable": "false",
+      "apiid": 8,
+      "apiname": "hundsun",
+      "config_file_path": "hundsun_config.ini"
+    },
+    {
+      "enable": "false",
+      "apiid": 16,
+      "apiname": "hundsunO32"
+    },
+    {
+      "enable": "true",
+      "apiid": 32,
+      "apiname": "tcpshm",
+      "use_shm": "true",
+      "server_ip": "127.0.0.1",
+      "server_port": 60000,
+      "client_name": "OMM",
+      "gateway": "HUNDSUN"
+    },
+    {
+        "enable": "false",
+        "apiid": 128,
+        "username": "10950911",
+        "password": "88888888",
+        "auth_code": "833RH54SS0A51XXO",
+        "app_id": "client_POTS_1.2.0"
+    }
+  ]
+}

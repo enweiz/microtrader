@@ -1,0 +1,45 @@
+{
+  "strategy":
+  {
+    "logger_name": "Strategy"
+  },
+  "message":
+  {
+    "address": "failover:(tcp://10.101.237.131:61616)?useAsyncSend=true",
+    "server_publish_topic_name": "SERVER_SIDE_PUBLISH_DEV",
+    "client_demand_queue_name": "CLIENT_SIDE_DEMAND_DEV"
+  },
+  "database":
+  {
+    "database_file_name": "OptionMM.db",
+    "redis_host": "127.0.0.1",
+    "redis_port": 6379,
+    "redis_database": 0
+  },
+  "risk":
+  {
+    "calculation_interval": 100,
+    "publish_interval": 2000
+  },
+  "order/quote":
+  {
+    "outstanding_position_threshold": 0
+  },
+  "option_pricing_utility":
+  {
+    "holiday_weight": 1.0
+  },
+  "future_obligation":
+  [
+    {
+      "future_id": "ag2004",
+      "max_tick": 6,
+      "min_volume": 15
+    },
+    {
+      "future_id": "ag2006",
+      "max_tick": 6,
+      "min_volume": 15
+    }
+  ]
+}

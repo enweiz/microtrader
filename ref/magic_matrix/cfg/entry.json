@@ -1,0 +1,111 @@
+{
+  "broker": [
+    "simnow_ctp_24h"
+  ],
+  "backtest": {
+    "id": 0,
+    "type": "BT",
+    "protocol": "http",
+    "url_md": "150.158.124.7:8086", //influxdb
+    "url_td": "127.0.0.1:13000", //not use now   
+    "username": "admin", //influxdb's username
+    "password": "admin_pwd", //influxdb's password
+    "database": "CTP_Format_MD",
+    "oms_dir": ".",
+    "days": "2020-11-19,2020-11-20",
+    "tasks": [
+      {
+        "begin_time": "21:00:00.0000000Z", //influxdb's time fromat
+        "end_time": "22:59:00.0000000Z",
+        "task_per_time": 0 //unit is miniter
+      },
+      {
+        "begin_time": "09:00:00.0000000Z", //influxdb's time fromat
+        "end_time": "11:30:00.0000000Z",
+        "task_per_time": 5 //unit is miniter
+      },
+      {
+        "begin_time": "13:00:00.0000000Z", //influxdb's time fromat
+        "end_time": "15:00:00.0000000Z",
+        "task_per_time": 5 //unit is miniter
+      }
+    ],
+    "position": {
+      "avg_buy_price": 3850,
+      "avg_sell_price": 3850,
+      "td_long_pos": 0,
+      "td_short_pos": 0
+    }
+  },
+  "simnow_ctp_24h": {
+    "id": 3,
+    "type": "CTP",
+    "protocol": "tcp",
+    "url_md": "180.168.146.187:10131",
+    "url_td": "180.168.146.187:10130",
+    "broker_id": "9999",
+    "account_id": "168139", //163592
+    "password": "human1314",
+    "app_id": "simnow_client_test",
+    "auth_code": "0000000000000000",
+    "client_id": "7777",
+    "RBLen": 100000
+  },
+  "dce_ctp_ht": {
+    "id": 4,
+    "type": "CTP",
+    "protocol": "tcp",
+    "url_md": "59.46.173.170:61213", //"124.74.247.72:61213",
+    "url_td": "59.46.173.170:61205",
+    "broker_id": "3040",
+    "account_id": "88767766",
+    "password": "ht131206",
+    "app_id": "HTGW_CM2DOMM_190702",
+    "auth_code": "7U6F9TB5GPFNVZ1O",
+    "client_id": "7777",
+    "RBLen": 100000
+  },
+  "spdlog": {
+    "log_dir":"./log",
+    "log_level": "warning"
+  },
+  "cfg_path": {
+    "future_cfg_path": "./cfg/future.json",
+    "db_path": "./cfg/InstrumentDB.db"
+  },
+  "monitor": {
+    "publish_port": 8888,
+    "pull_port": 9999
+  },
+  "ledger": {
+    "publish_port": 9000,
+    "pull_port": 9001
+  },
+  "strategy": [
+    {
+      "name": "future_strategy",
+      "id": 1,
+      "dir": "./log",
+      "instrument_ids": {
+        "futures": {
+          "benchmark": "eg2105",
+          "market_making": "eg2103,eg2104,eg2102"
+        },
+        "options": {}
+      }
+    }
+    // ,
+    // {
+    //  "name": "future_strategy",
+    //  "id": 2,
+    //  "dir": ".",
+    //  "instrument_ids": {
+    //    "futures": {
+    //      "benchmark": "MA101",
+    //      "market_making": "MA102,MA103,MA104"
+    //    },
+    //    "options": {}
+    //  }
+    //}
+  ]
+}

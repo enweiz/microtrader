@@ -1,0 +1,22 @@
+﻿  cl: 命令行 warning D9035 :“Gm”选项已否决，并将在将来的版本中移除
+  StrategyFactory.cpp
+  strategy.cpp
+  Thread.cpp
+D:\ProjectAlpha\MicroTraderWinLinux523\src\Thread.cpp(25,27): error C2039:  “bind”: 不是“std”的成员
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.22.27905\include\thread(23): message :  参见“std”的声明
+  StgyIFUseMa.cpp
+  HuDie.cpp
+  DemoStrategy.cpp
+  Order.cpp
+  IniFile.cpp
+  Indicators.cpp
+  IDataCenter.cpp
+  DataModule.cpp
+  CtpLog.cpp
+  Common.cpp
+  traderspi.cpp
+  mdspi.cpp
+  MicroTrade.cpp
+  Event.cpp
+  正在生成代码...
+D:\ProjectAlpha\MicroTraderWinLinux523\src\Thread.cpp(25,31): error C3861:  “bind”: 找不到标识符

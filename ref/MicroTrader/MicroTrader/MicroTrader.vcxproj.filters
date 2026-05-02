@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Src">
+      <UniqueIdentifier>{73185f86-89a0-445a-94ae-84df670b741a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\api">
+      <UniqueIdentifier>{e4d4bdaf-44de-4c68-8d45-2552f83a8c46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\api\trade">
+      <UniqueIdentifier>{0e19b350-32c5-4001-8abe-177467dafb5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\api\trade\win">
+      <UniqueIdentifier>{eaebfb35-621d-4d90-83df-ec704e5a1dc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\api\trade\win\lib">
+      <UniqueIdentifier>{9d4abbf1-628b-4337-8c59-66f1b6038548}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\api\trade\win\public">
+      <UniqueIdentifier>{b2aa2b23-14fe-47eb-8dc5-4379051895d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\md">
+      <UniqueIdentifier>{433adca6-d4a4-4e1b-a578-f5820bca7462}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\order">
+      <UniqueIdentifier>{04a2e71a-6d58-4828-9328-4a63e54eeeec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\头文件">
+      <UniqueIdentifier>{10ad422c-9f8c-4848-a96b-b1e78b8416c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\源文件">
+      <UniqueIdentifier>{f92b90b5-2522-4d34-bc81-56433927a3eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\策略">
+      <UniqueIdentifier>{274d2508-2600-4e06-9673-40def0d54875}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\策略\src_cpp">
+      <UniqueIdentifier>{b274c203-ec8b-4403-9be7-5aaa36aca086}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\策略\src_h">
+      <UniqueIdentifier>{10aa7e0a-4e90-42e9-b3b6-73db22d0af63}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\src\MicroTrade.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\md\mdspi.cpp">
+      <Filter>Src\md</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\order\traderspi.cpp">
+      <Filter>Src\order</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Common.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\CtpLog.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\DataModule.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\IDataCenter.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Indicators.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\IniFile.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Order.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Thread.cpp">
+      <Filter>Src\源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\strategy\strategy.cpp">
+      <Filter>Src\策略\src_cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\strategy\StrategyFactory.cpp">
+      <Filter>Src\策略\src_cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\strategy\DemoStrategy.cpp">
+      <Filter>Src\策略\src_cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\strategy\HuDie.cpp">
+      <Filter>Src\策略\src_cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\strategy\StgyIFUseMa.cpp">
+      <Filter>Src\策略\src_cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Event.cpp">
+      <Filter>Src\头文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\src\api\trade\win\lib\thostmduserapi.dll">
+      <Filter>Src\api\trade\win\lib</Filter>
+    </None>
+    <None Include="..\src\api\trade\win\lib\thosttraderapi.dll">
+      <Filter>Src\api\trade\win\lib</Filter>
+    </None>
+    <None Include="ClassDiagram.cd" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\src\api\trade\win\lib\thostmduserapi.lib">
+      <Filter>Src\api\trade\win\lib</Filter>
+    </Library>
+    <Library Include="..\src\api\trade\win\lib\thosttraderapi.lib">
+      <Filter>Src\api\trade\win\lib</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\src\api\trade\win\public\ThostFtdcMdApi.h">
+      <Filter>Src\api\trade\win\public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\api\trade\win\public\ThostFtdcTraderApi.h">
+      <Filter>Src\api\trade\win\public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\api\trade\win\public\ThostFtdcUserApiDataType.h">
+      <Filter>Src\api\trade\win\public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\api\trade\win\public\ThostFtdcUserApiStruct.h">
+      <Filter>Src\api\trade\win\public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\md\depthmduserapi.h">
+      <Filter>Src\md</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\md\mdspi.h">
+      <Filter>Src\md</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\order\traderspi.h">
+      <Filter>Src\order</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Common.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\CtpLog.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\DataModule.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\IDataCenter.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Indicators.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\IniFile.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\MicroTrade.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Order.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Thread.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\strategy\strategy.h">
+      <Filter>Src\策略\src_h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\strategy\StrategyFactory.h">
+      <Filter>Src\策略\src_h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\strategy\DemoStrategy.h">
+      <Filter>Src\策略\src_h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\strategy\HuDie.h">
+      <Filter>Src\策略\src_h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\strategy\StgyIFUseMa.h">
+      <Filter>Src\策略\src_h</Filter>
+    </ClInclude>
+    <ClInclude Include="..\src\Event.h">
+      <Filter>Src\头文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

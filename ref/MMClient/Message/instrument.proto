@@ -1,0 +1,193 @@
+syntax = "proto2";
+
+message InstrumentMessage
+{
+    optional double market_bid1_price = 1;
+    optional int32 market_bid1_volume = 2;
+    optional double market_ask1_price = 3;
+    optional int32 market_ask1_volume = 4;
+    repeated int32 bid_volume = 5;
+    repeated int32 ask_volume = 6;
+    repeated int64 bid_internal_id = 7;
+    repeated int64 ask_internal_id = 8;
+    repeated double bid_price = 9;
+    repeated double ask_price = 10;
+    repeated int32 bid_traded = 11;
+    repeated int32 ask_traded = 12;
+    repeated int32 bid_status = 13;
+    repeated int32 ask_status = 14;
+    required string instrument_id = 15;
+    optional int32 instrument_index = 16;
+    optional int32 platform_id = 22;
+    optional int64 expiry_date = 23;
+    optional int32 call_put = 24;
+    optional double strike = 25;
+    optional int32 multiplier = 26;
+    optional string underlying_id = 27;
+    optional double upper_limit = 28;
+    optional double lower_limit = 29;
+    optional int64 market_volume = 30;
+    optional int64 market_turnover = 31;
+    optional int32 long_position = 32;
+    optional int32 short_position = 33;
+    optional double pre_close_price = 34;
+    optional double pre_settle_price = 35;
+    optional double min_tick = 37;
+    optional int32 call_put_map_index = 38;
+    optional int32 exchange_id = 39;
+    optional double base_offset = 40;
+    optional double offset_adjust = 41;
+    optional double vol_adjust = 42;
+    optional double bid_spread = 43;
+    optional double ask_spread = 44;
+    optional string base_instrument_id = 45;
+    optional string instrument_name = 46;
+    optional string curve_name = 50;
+    repeated int32 error_id = 51;
+    repeated int32 bid_allowed = 52;
+    repeated int32 ask_allowed = 53;
+    repeated int32 sensitivity = 58;
+    repeated int32 lots = 59;
+    repeated double bid_vol_spread = 60;
+    repeated double ask_vol_spread = 61;
+    repeated double bid_base_spread = 62;
+    repeated double ask_base_spread = 63;
+    repeated int32 bid_trading_flag = 64;
+    repeated int32 ask_trading_flag = 65;
+    repeated int32 bid_origin_volume = 66;
+    repeated int32 ask_origin_volume = 67;
+    repeated int32 strategy_id = 68;
+    repeated int32 max_retries = 75;
+    repeated int32 retries = 76;
+    optional bool is_deleted = 77;
+    optional int32 pricing_model = 78;
+	optional int32 yield_curve_id = 79;
+    optional int32 base_instrument_multiplier = 80;
+    optional int32 instrument_type = 82;
+    optional int32 consolidator_type = 83;
+    repeated string child_instrument_id = 84;
+    optional int32 trading_status = 85;
+    optional int32 min_volume = 86;
+    optional bool is_responding = 87;
+    optional int64 obligated_response_sec = 88;
+    optional int64 max_response_delay_sec = 89;
+    optional int32 today_long_position = 90;
+    optional int32 today_short_position = 91;
+    optional double last_price = 92;
+    optional double theoretical_price = 93;
+    optional double theoretical_volatility = 94;
+    optional bool requote_allowed = 95;
+}
+
+message OrderMessage
+{
+    enum Side
+    {
+        BUY = 0;
+        SELL = 1;
+    }
+    enum PositionEffect
+    {
+        OPEN = 0;
+        CLOSE = 1;
+        CLOSE_TODAY = 2;
+        FORCE_CLOSE = 3;
+    }
+    enum OrderType
+    {
+        LIMIT = 0;
+        ANY = 1;
+    }
+    enum MatchCondition
+    {
+        GFD = 0;
+        FOK = 1;
+        FAK = 2;
+    }
+    enum OrderStatus
+    {
+        PENDING_ADD = 0;
+        PENDING_DELETE = 1;
+        EXCHANGE_ORDER = 2;
+        PARTIAL_FILLED = 3;
+        FILLED = 4;
+        DELETED = 5;
+        PARTIAL_DELETED = 6;
+        READY = 7;
+        INSERT_FAILED = 8;
+        DELETE_FAILED = 9;
+    }
+    enum SourceId
+    {
+        MARKET_MAKING = 0;
+        AUTO_TRADING = 1;
+        MANUAL = 2;
+    }
+    enum ExchangeId
+    {
+        SSE = 0;
+        SZSE = 1;
+        DCE = 2;
+        CZCE = 3;
+        SHFE = 4;
+        CFFEX = 5;
+    }
+    enum PlatformId
+    {
+        ROOTNET = 0;
+        FTDC = 1;
+        HUNDSUN = 2;
+    }
+    required string instrument_id = 1;
+    required int32 internal_order_id = 2;
+    required string order_id = 3;
+    required Side side = 4;
+    required PositionEffect position_effect = 5;
+    required OrderType order_type = 6;
+    required MatchCondition match_condition = 7;
+    required double price = 8;
+    required int32 volume_original_total = 9;
+    required int32 volume_total = 10;
+    required int32 volume_traded = 11;
+    required OrderStatus order_status = 12;
+    required string error_message = 13;
+    required int32 portfolio_id = 14;
+    required SourceId source_id = 15;
+    required int32 strategy_id = 16;
+    required int32 level = 17;
+    required ExchangeId exchange_id = 18;
+    required PlatformId platform_id = 19;
+}
+
+message RiskMessage
+{
+    required string instrument_id = 1;
+    required int32 portfolio_id = 2;
+    required int32 long_position = 3;
+    required int32 short_position = 4;
+    required int32 long_position_changed = 5;
+    required int32 short_position_changed = 6;
+    required double long_invested = 7;
+    required double short_invested = 8;
+    required double long_invested_changed = 9;
+    required double short_invested_changed = 10;
+    required double delta_position_changed = 11;
+    required double delta_invested_changed = 12;
+    required double vega_position_changed = 13;
+    required double vega_invested_changed = 14;
+    required double delta = 15;
+    required double gamma = 16;
+    required double vega = 17;
+    required double theta = 18;
+    required double day_trade_result_market = 19;
+    required double day_trade_result_theoretical = 20;
+    required double day_position_result_market = 21;
+    required double day_position_result_theoretical = 22;
+    required double day_delta_result_theoretical = 23;
+    required double day_vega_result_theoretical = 24;
+}
+
+message RiskMessagePack
+{
+    repeated RiskMessage risk = 1;
+}

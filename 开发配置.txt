@@ -1,0 +1,29 @@
+C:\AlphaMoment\ref  是参考资料和代码，可以浏览，复制到项目中，但是本目录不得更改，删除。
+资料较多，可以按需浏览。从框架设计，数据结构，策略都可以借鉴。
+Windows 开发简化设计， 暂时不用 redis， 改用 DolphinDB 共享流数据表 传递消息。
+项目基于 C++17,  如果建议 C++ 20 或者更高版本 必要，请告知我。
+Windows版本 使用  C:\msys64   中的 mingw64 编译器. 
+部分所需 dll 在 c:\msys64\mingw64\bin (加入 PATH). 
+编写 bulid.bat 作为自动编译批处理文件.
+支持 UTF-8 编码, 编写 run.bat 文件作为程序进程依次启动入口.  
+基础数据: http://www.openctp.cn/DataCenter.html
+合约查询: http://www.openctp.cn/Instruments.html 
+费率查询: http://www.openctp.cn/fees.html
+CTPAPI参考资料： http://www.openctp.cn/CTPAPI.html
+openctp 7x24环境：
+接口目录：C:\AlphaMoment\tts
+BrokerID: 9999
+AppID:无
+AuthCode:无
+724账号：18413
+仿真账号：17797
+密码：123456
+品种：股票、期货、期权、ETF期权
+交易前置：tcp://trading.openctp.cn:30001
+行情前置:	tcp://trading.openctp.cn:30011
+开发测试基于 ctp-6.7.11 接口 ,  tts 724 仿真；
+DolphinDB
+本机： http://localhost:8848/
+用户名： Admin 
+密码：123456 
+redis:  不适用于 Windows

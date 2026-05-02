@@ -1,0 +1,1 @@
+ALTER TABLE risk ADD COLUMN day_penalty_result NUMERIC DEFAULT 0;

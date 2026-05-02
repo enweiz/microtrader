@@ -1,0 +1,1 @@
+ALTER TABLE base_info ADD COLUMN price_return_std NUMERIC DEFAULT 0.001;

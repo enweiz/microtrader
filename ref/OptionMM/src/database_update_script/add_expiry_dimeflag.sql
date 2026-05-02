@@ -1,0 +1,3 @@
+ALTER TABLE expiry ADD COLUMN diming_flag NUMERIC DEFAULT 0;
+ALTER TABLE expiry ADD COLUMN diming_multiplier NUMERIC DEFAULT 1.0;
+ALTER TABLE expiry ADD COLUMN vol_panic_multiplier NUMERIC DEFAULT 1.0;

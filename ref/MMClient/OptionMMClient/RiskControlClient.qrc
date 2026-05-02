@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/RiskControlClient">
+        <file>110.png</file>
+        <file>warning.png</file>
+        <file>Information.png</file>
+    </qresource>
+</RCC>

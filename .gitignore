@@ -1,0 +1,33 @@
+# Build outputs
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+
+# TTS DLLs (runtime deployed, not source)
+*.dll
+
+# Runtime data
+log/
+config/*.db
+config/*.db-journal
+config/*.db-wal
+config/*.db-shm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+nul

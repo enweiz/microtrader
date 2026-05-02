@@ -1,0 +1,1860 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{D9D6E242-F8AF-46E4-B9FD-80ECBC20BA3E}</UniqueIdentifier>
+      <Extensions>qrc;*</Extensions>
+      <ParseFiles>false</ParseFiles>
+    </Filter>
+    <Filter Include="Header Files\TradingPage">
+      <UniqueIdentifier>{a83d34bf-5084-4e3f-b99b-32d77923ee37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Generated Files">
+      <UniqueIdentifier>{71ED8ED8-ACB9-4CE9-BBE1-E00B30144E11}</UniqueIdentifier>
+      <Extensions>moc;h;cpp</Extensions>
+      <ParseFiles>true</ParseFiles>
+    </Filter>
+    <Filter Include="Generated Files\Debug">
+      <UniqueIdentifier>{8b9e81cc-bd56-465c-a1a1-bf340ab0fd9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Generated Files\Release">
+      <UniqueIdentifier>{19c9d78e-3673-4a4d-908b-bc51db2ee7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\StrategyForm">
+      <UniqueIdentifier>{aa86ba0b-da4a-4df4-9eb8-4d72e526ddbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\StrategyForm">
+      <UniqueIdentifier>{de0720a0-5612-471f-8325-bfea31fd3425}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\RiskForm">
+      <UniqueIdentifier>{232976dd-ba5b-4b2c-aaf0-67e66ddba7e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\OrderList">
+      <UniqueIdentifier>{e5e6c566-956c-46ed-97d9-6a225ca3b381}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OrderList">
+      <UniqueIdentifier>{c24dbee8-2ead-4aeb-a1ad-91da515d5417}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\TradeList">
+      <UniqueIdentifier>{f4bd0d0e-c112-42cd-8449-3a8d9cc5aa21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\TradeList">
+      <UniqueIdentifier>{a149571f-bc74-4da2-9ac8-f10e5f5832b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\VolatilityManager">
+      <UniqueIdentifier>{51d7eee5-2e35-4e8e-bd6c-c140c6b70ccb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\VolatilityManager">
+      <UniqueIdentifier>{0e2f2f07-31b3-42b8-8e3d-7b3e784646ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\InstrumentData">
+      <UniqueIdentifier>{f1e02f3e-10f9-43c6-ba15-7356f1399f3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InstrumentData">
+      <UniqueIdentifier>{067b0d8c-98b0-4913-898c-c88d2265c109}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\VolatilityCurve">
+      <UniqueIdentifier>{10e1d6b8-9765-4ffe-a6fe-e04b4b1182fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\VolatilityCurve">
+      <UniqueIdentifier>{15c5053e-f2e4-4dab-9eb1-dca4d8673604}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\RiskForm">
+      <UniqueIdentifier>{72349f1d-313e-4b31-8c3a-5027edfb9347}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\TradingPage">
+      <UniqueIdentifier>{0a376573-1c78-4ae6-9137-ece0daeb652b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Message">
+      <UniqueIdentifier>{1ed971b7-b4e3-420c-a2f4-c4173b75b643}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="QuoteList">
+      <UniqueIdentifier>{53da5ad5-811c-47ae-ba39-f3cb09cf18bd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionMMClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MessageService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Functions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewerTreeItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ViewerEditModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingPageViewModel.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingPageForm.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="ResizableTableView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectColumnModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingPageProxyModel.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="PortfolioForm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SummariesModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionPricingUtilities.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StrategyForm.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="AddStrategyDialog.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="ResizableTreeView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectColumnTreeModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StrategyDataModel.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AddCurveDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AddStrategyDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_CallPutParingProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentDataSourceModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentViewer.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_MessageService.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_MultipleSelectionEditDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_MultipleSelectionEditTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OptionMMClient.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderListForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_PortfolioForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ResizableTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskSourceModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SelectColumnModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_StrategyDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_StrategyForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SummariesModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradeListForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingPageForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingPageProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingPageViewModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ViewerEditModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityCurveDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityManagerModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_WingModelPlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskSourceDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="MultipleSelectionEditDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MultipleSelectionEditTableView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_UnderlyingProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="UnderlyingProxyModel.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentsViewerModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskSourceTreeView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderListDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderListProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderDataModel.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderListDelegate.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderListForm.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderListProxyModel.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderListTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_NoEditorUpdateItemDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="NoEditorUpdateItemDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradeListTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ResizableTreeView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SelectColumnTreeModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskSourceForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="TradeDataModel.cpp">
+      <Filter>Source Files\TradeList</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradeDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="TradeListForm.cpp">
+      <Filter>Source Files\TradeList</Filter>
+    </ClCompile>
+    <ClCompile Include="TradeListTableView.cpp">
+      <Filter>Source Files\TradeList</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingControlParingProxyModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingControlProxyModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingControlDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AddCurveDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AddStrategyDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_CallPutParingProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentDataSourceModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentsViewerModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentViewer.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_MessageService.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_MultipleSelectionEditDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_MultipleSelectionEditTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_NoEditorUpdateItemDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OptionMMClient.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderListDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderListForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderListProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderListTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_PortfolioForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ResizableTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ResizableTreeView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskSourceDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskSourceForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskSourceModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskSourceTreeView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SelectColumnModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SelectColumnTreeModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_StrategyDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_StrategyForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SummariesModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradeDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradeListForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradeListTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingPageForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingPageProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingPageViewModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_UnderlyingProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ViewerEditModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityCurveDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityManagerModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_WingModelPlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentDownloadForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentDownloadForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_PortfolioDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_PortfolioDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="PortfolioDataModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AddPortfolioDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AddPortfolioDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="AddPortfolioDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingControl.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingControlDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingControlParingProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingControlProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityHis.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityHisModelPlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityManagerPlus.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityManagerPlus.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityParametersWidget.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityParametersWidget.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilitySurfaceWidget.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilitySurfaceWidget.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityCurvePlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityCurvePlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityCurveDialog.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityHis.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityHisModelPlot.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityManagerModel.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityManagerPlus.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityParametersWidget.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilitySurfaceWidget.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityCurve.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityCurve.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingControl.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingControlDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingControlParingProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingControlProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityHis.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityHisModelPlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="AddCurveDialog.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SetCurveDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SetCurveDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="SetCurveDialog.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentDataModel.cpp">
+      <Filter>Source Files\InstrumentData</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentDataSourceModel.cpp">
+      <Filter>Source Files\InstrumentData</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentDownloadForm.cpp">
+      <Filter>Source Files\InstrumentData</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentViewer.cpp">
+      <Filter>Source Files\InstrumentData</Filter>
+    </ClCompile>
+    <ClCompile Include="CallPutParingProxyModel.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_OrderPanel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_OrderPanel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OrderListTableView.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="ZeroCouponYieldCurveData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ZeroCouponYieldCurves.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ZeroCouponYieldCurves.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ZeroCouponYieldCurves.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LocalLinearModelPlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="UserLogin.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_UserLogin.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LoginService.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_CombinePlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_CombinePlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentListModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentListModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentListModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="STOPButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_STOPButton.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_STOPButton.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LoginService.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_UserLogin.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LimitDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LimitDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LimitDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="NotificationDataModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_NotificationDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_NotificationDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="NotificationDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_NotificationDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_NotificationDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskControlClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskControlClient.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskControlClient.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\qrc_RiskControlClient.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EditStrategyParameterDialog.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_EditStrategyParameterDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_EditStrategyParameterDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="EditStrategyParameterDialog.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_StrategyTableDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_StrategyTableDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="StrategyTableDelegate.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\qrc_OptionMMClient.cpp">
+      <Filter>Generated Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ApplyStrategyDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ApplyStrategyDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LocalLinearModelMatrixTableModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LocalLinearModelMatrixTableModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LocalLinearCurveMatrixDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LocalLinearCurveMatrixDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_BetaMatrixDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_BetaMatrixDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ConsolidateInstrumentForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ConsolidateInstrumentForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsolidateInstrumentForm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundService.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SoundService.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SoundService.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingTimeManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_TradingTimeManager.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_TradingTimeManager.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="WingModelPlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="WingModelCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityCurvePlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="MarketImpliedCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="LocalLinearModelMatrixTableModel.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="LocalLinearModelCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="LocalLinearCurveMatrixDelegate.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="CombinePlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="CombineCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="BetaMatrixDialog.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteRequestDataModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteRequestDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteRequestDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteRequestWindow.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteRequestWindow.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteRequestWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ContractWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ContractWindow.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ContractWindow.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ContractViewProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ContractViewProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="ContractViewProxyModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InstrumentTableView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_InstrumentTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_InstrumentTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_DataTypes.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_DataTypes.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="WeightedAverageCurve.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EnhancedWingCurveVC.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="EnhancedWingCurveVC.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_StrategyFormProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="StrategyFormProxyModel.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_StrategyFormProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LocalLinearModelPlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskSourceDelegate.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskSourceForm.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskSourceModel.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskSourceTreeView.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="UpdatePositionDialog.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_UpdatePositionDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_UpdatePositionDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="EnhancedWingCurveVCSC.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_EnhancedWingCurveVCSCPlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_EnhancedWingCurveVCSCPlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="EnhancedWingCurveVCSCPlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="AbnormalNoticeWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AbnormalNoticeDataModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AbnormalNoticeDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AbnormalNoticeDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AbnormalNoticeWindow.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AbnormalNoticeWindow.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AbnormalNoticeProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AbnormalNoticeProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="AbnormalNoticeProxyModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_SoundSetDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RestrainedMarketImpliedCurvePlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="RestrainedMarketImpliedCurve.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="RestrainedMarketImpliedCurvePlot.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RestrainedMarketImpliedCurvePlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ObligationStaterDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ObligationStaterDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_EnhancedWingCurveVCSC.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_EnhancedWingCurveVCSC.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AbnormalNoticeDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AbnormalNoticeDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="AbnormalNoticeDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingPageFormMini.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="ExpiryParameterSetting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ExpiryParameterSetting.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ExpiryParameterSetting.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LocalLinearModelPlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_SoundSetDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundSetDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteRequestProxyModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteRequestProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteRequestProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="ObligationStaterDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ObligationStaterModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ObligationStaterModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="ObligationStaterModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ExecDataModel.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ExecDataModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ExecDataModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_ExecListForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_ExecListForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="ExecListForm.cpp">
+      <Filter>Source Files\OrderList</Filter>
+    </ClCompile>
+    <ClCompile Include="BatchExecWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_BatchExecWindow.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_BatchExecWindow.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskMatrix.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskMatrix.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskMatrix.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LighteningOrderPanel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LighteningOrderPanel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LighteningOrderPanel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LighteningOrderPanelDelegate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LighteningOrderPanelDelegate.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LighteningOrderPanelDelegate.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LighteningOrderPanelModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LighteningOrderPanelModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LighteningOrderPanelModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoTimingStop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AutoTimingStop.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AutoTimingStop.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="TradingPageFormMiniManager.cpp">
+      <Filter>Source Files\TradingPage</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityManagerPlusMini.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityManagerPlusMini.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_LoadingDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_LoadingDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="LoadingDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityManagerPlusMini.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityManagerPlusMiniManager.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="ApplyStrategyDialog.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="StrategyActiveActionDialog.cpp">
+      <Filter>Source Files\StrategyForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_StrategyActiveActionDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_StrategyActiveActionDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RiskFormProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RiskFormProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="RiskFormProxyModel.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityRiskPlot.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityRiskPlot.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatityCombinePlotWidget.cpp">
+      <Filter>Source Files\VolatilityCurve</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityRiskPlot.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="AdjustPortfolioDialog.cpp">
+      <Filter>Source Files\RiskForm</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_AdjustPortfolioDialog.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_AdjustPortfolioDialog.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_VolatilityHisGroup.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_VolatilityHisGroup.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="VolatilityHisGroup.cpp">
+      <Filter>Source Files\VolatilityManager</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_RestrainedMarketImpliedCurve.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_RestrainedMarketImpliedCurve.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="QuotePanel.cpp">
+      <Filter>QuoteList</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteListModel.cpp">
+      <Filter>QuoteList</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteListModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteListModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteListForm.cpp">
+      <Filter>QuoteList</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteListProxyModel.cpp">
+      <Filter>QuoteList</Filter>
+    </ClCompile>
+    <ClCompile Include="QuoteListTableView.cpp">
+      <Filter>QuoteList</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuotePanel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuotePanel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteListForm.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteListForm.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteListProxyModel.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteListProxyModel.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Debug\moc_QuoteListTableView.cpp">
+      <Filter>Generated Files\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\Release\moc_QuoteListTableView.cpp">
+      <Filter>Generated Files\Release</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="OptionMMClient.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OptionMMClient.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OptionMMClient.qrc">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="MessageService.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ViewerEditModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="MultipleSelectionEditTableView.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingPageForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SelectColumnModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ResizableTableView.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SelectColumn.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingPageForm.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingPageProxyModel.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingPageViewModel.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityCurve.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderListForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="PortfolioForm.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="PortfolioForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradeListForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SummariesModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="PortfolioAddForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SummariesForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddCurveDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyForm.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddStrategyDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddStrategyDialog.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentViewer.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SetColors.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ResizableTreeView.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SelectColumnTreeModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyDataModel.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskSourceDelegate.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskSourceForm.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskSourceModel.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskSourceTreeView.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilitySnapshot.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="MultipleSelectionEditDelegate.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="MultipleSelectionEditTableView.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="UnderlyingProxyModel.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskSourceTreeView.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderDataModel.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderListForm.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderListDelegate.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderListProxyModel.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="NoEditorUpdateItemDelegate.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradeDataModel.h">
+      <Filter>Header Files\TradeList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradeListTableView.h">
+      <Filter>Header Files\TradeList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradeListForm.h">
+      <Filter>Header Files\TradeList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingControl.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingControlProxyModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingControlParingProxyModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingControl.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingControlDelegate.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityHis.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentDownloadForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="PortfolioDataModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddPortfolioDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddPortfolioDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityParametersWidget.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilitySurfaceWidget.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityCurveDialog.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityHis.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityHisModelPlot.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityManagerModel.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityManagerPlus.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityParametersWidget.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilitySurfaceWidget.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AddCurveDialog.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SetCurveDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SetCurveDialog.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentDataModel.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentDataSourceModel.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentDownloadForm.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentsViewerModel.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentViewer.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </CustomBuild>
+    <CustomBuild Include="CallPutParingProxyModel.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderPanel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderPanel.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="OrderListTableView.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ZeroCouponYieldCurvesDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ZeroCouponYieldCurves.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="UserLogin.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LoginService.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="EditStrategyParameterDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="STOPButton.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="STOPButton.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LimitDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="NotificationDataModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="NotificationDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskControlClient.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskControlClient.qrc">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskControlClient.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentListModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="EditStrategyParameterDialog.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyTableDelegate.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ApplyStrategyDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="BetaMatrixDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ConsolidateInstrumentForm.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ConsolidateInstrumentForm.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="TradingTimeManager.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="CombinePlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="WingModelPlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityCurvePlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LocalLinearCurveMatrixDelegate.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LocalLinearModelMatrixTableModel.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="BetaMatrixDialog.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteRequestDataModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteRequestWindow.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteRequestWindow.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ContractWindow.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ContractViewProxyModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="InstrumentTableView.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="DataTypes.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SoundService.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="DataTypes.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyFormProxyModel.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="UpdatePositionDialog.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="UpdatePositionDialog.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="EnhancedWingCurveVCSCPlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AbnormalNoticeDataModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AbnormalNoticeWindow.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AbnormalNoticeProxyModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RestrainedMarketImpliedCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RestrainedMarketImpliedCurvePlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ObligationStaterDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="EnhancedWingCurveVCSC.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AbnormalNoticeDelegate.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ExpiryParameterSetting.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LocalLinearModelPlot.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </CustomBuild>
+    <CustomBuild Include="SoundSetDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteRequestProxyModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ObligationStaterModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ExecDataModel.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ExecListForm.h">
+      <Filter>Header Files\OrderList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="BatchExecWindow.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskMatrix.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LighteningOrderPanel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LighteningOrderPanelDelegate.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LighteningOrderPanelModel.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AutoTimingStop.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityManagerPlusMini.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="LoadingDialog.h">
+      <Filter>Header Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ApplyStrategyDialog.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Message\instrument.proto">
+      <Filter>Source Files\Message</Filter>
+    </CustomBuild>
+    <CustomBuild Include="StrategyActiveActionDialog.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="RiskFormProxyModel.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityRiskPlot.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="AdjustPortfolioDialog.h">
+      <Filter>Header Files\RiskForm</Filter>
+    </CustomBuild>
+    <CustomBuild Include="VolatilityHisGroup.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteListModel.h">
+      <Filter>QuoteList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuotePanel.h">
+      <Filter>QuoteList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteListForm.h">
+      <Filter>QuoteList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteListProxyModel.h">
+      <Filter>QuoteList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuoteListTableView.h">
+      <Filter>QuoteList</Filter>
+    </CustomBuild>
+    <CustomBuild Include="QuotePanel.ui">
+      <Filter>Form Files</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LockFreeMPMCQueue.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ViewerTreeItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_MultipleSelectionEditTableView.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_OptionMMClient.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_OrderListForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_PortfolioAddForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_PortfolioForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_RiskForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_SummariesForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_TradeListForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_TradingPageForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_WingCurve.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionPricingUtilities.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_AddCurveDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_StrategyForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_AddStrategyDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_VolatilityCurve.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_SelectColumn.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeItem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_InstrumentViewer.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_InstrumentDownloadForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_AddPortfolioDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_SetColors.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_TradingControl.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_VolatilityHis.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_VolatilitySnapshot.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_InstrumentViwer.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_VolatilityParametersWidget.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_VolatilitySurfaceWidget.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_SetCurveDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InstrumentTreeItem.h">
+      <Filter>Header Files\InstrumentData</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_OrderPanel.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_ZeroCouponYieldCurvesDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ZeroCouponYieldCurveData.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_EditStrategyParameterDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_STOPButton.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_RiskControlClient.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StrategyParameterEditDelegate.h">
+      <Filter>Header Files\StrategyForm</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_EditStrategyParameterDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_ApplyStrategyDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_BetaMatrixDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ModifiableColumnColorModel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_ConsolidateInstrumentForm.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CombineCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="WingModelCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="LocalLinearModelCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="MarketImpliedCurve.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_QuoteRequestWindow.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="WeightedAverageCurve.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EnhancedWingCurveVC.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_UpdatePositionDialog.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TradingPageFormMini.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </ClInclude>
+    <ClInclude Include="FramelessDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TradingPageFormMiniManager.h">
+      <Filter>Header Files\TradingPage</Filter>
+    </ClInclude>
+    <ClInclude Include="VolatilityManagerPlusMiniManager.h">
+      <Filter>Header Files\VolatilityManager</Filter>
+    </ClInclude>
+    <ClInclude Include="VolatityCombinePlotWidget.h">
+      <Filter>Header Files\VolatilityCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_QuotePanel.h">
+      <Filter>Generated Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="config.ini" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Message\CMakeLists.txt">
+      <Filter>Source Files\Message</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="OptionMMClient.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

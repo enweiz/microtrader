@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/Icon">
+        <file>STOP.png</file>
+        <file>sidebar.png</file>
+    </qresource>
+    <qresource prefix="/Sounds">
+        <file>Sounds/Weapons/01whip.wav</file>
+        <file>Sounds/Firearms/02guncock2.wav</file>
+        <file>Sounds/Firearms/03colt45.wav</file>
+        <file>Sounds/BellsSirens/07bushorn.wav</file>
+        <file>Sounds/BellsSirens/01smallbell.wav</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OptionMMClientClass</class>
+ <widget class="QMainWindow" name="OptionMMClientClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>630</width>
+    <height>23</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>550</width>
+    <height>0</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>16777215</width>
+    <height>23</height>
+   </size>
+  </property>
+  <property name="contextMenuPolicy">
+   <enum>Qt::NoContextMenu</enum>
+  </property>
+  <property name="windowTitle">
+   <string>OptionMMClient</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <property name="maximumSize">
+    <size>
+     <width>0</width>
+     <height>0</height>
+    </size>
+   </property>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>630</width>
+     <height>23</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuInstrument">
+    <property name="title">
+     <string>Instrument</string>
+    </property>
+    <addaction name="actionViewer"/>
+   </widget>
+   <widget class="QMenu" name="menuTrade">
+    <property name="title">
+     <string>Trade</string>
+    </property>
+    <addaction name="actionTradingPage"/>
+    <addaction name="actionContractWindow"/>
+    <addaction name="separator"/>
+    <addaction name="actionExpirySetting"/>
+    <addaction name="actionStatisticWindow"/>
+    <addaction name="actionTradingControl"/>
+    <addaction name="separator"/>
+    <addaction name="actionOrderPanel"/>
+    <addaction name="actionLighteningOrderPanel"/>
+    <addaction name="actionQuotePanel"/>
+    <addaction name="actionBatchOrder"/>
+    <addaction name="actionTradeList"/>
+    <addaction name="actionBatch_Exec_Window"/>
+    <addaction name="separator"/>
+    <addaction name="actionStop_Button"/>
+   </widget>
+   <widget class="QMenu" name="menuOrder">
+    <property name="title">
+     <string>Order</string>
+    </property>
+    <addaction name="actionOrderList"/>
+    <addaction name="actionExec_List"/>
+    <addaction name="actionQuote_Request_Window"/>
+    <addaction name="actionQuote_List"/>
+   </widget>
+   <widget class="QMenu" name="menuRisk">
+    <property name="title">
+     <string>Risk</string>
+    </property>
+    <addaction name="actionRisk"/>
+    <addaction name="actionRiskMatrix"/>
+    <addaction name="separator"/>
+    <addaction name="actionUpdate_Position"/>
+   </widget>
+   <widget class="QMenu" name="menuVolatility">
+    <property name="title">
+     <string>Volatility</string>
+    </property>
+    <addaction name="actionVolatilityManager"/>
+    <addaction name="actionBackup_Volatility"/>
+    <addaction name="separator"/>
+    <addaction name="actionVolatility_His"/>
+    <addaction name="actionVolatilityHis_Group"/>
+   </widget>
+   <widget class="QMenu" name="menuStrategy">
+    <property name="title">
+     <string>Strategy</string>
+    </property>
+    <addaction name="actionStrategyManager"/>
+   </widget>
+   <widget class="QMenu" name="menuSetting">
+    <property name="title">
+     <string>其他</string>
+    </property>
+    <addaction name="actionZero_coupon_yield_curves"/>
+    <addaction name="separator"/>
+    <addaction name="actionSound_Mode_Switch"/>
+    <addaction name="separator"/>
+    <addaction name="actionRecord_Dialog_Positions"/>
+    <addaction name="actionRecover_Dialog_Positions"/>
+    <addaction name="separator"/>
+    <addaction name="actionAbnormal_Notice_Window"/>
+    <addaction name="separator"/>
+    <addaction name="actionAuto_Position_Check"/>
+    <addaction name="actionAutoTimingStop"/>
+    <addaction name="actionOutputLog"/>
+   </widget>
+   <widget class="QMenu" name="menuPortfolio">
+    <property name="title">
+     <string>Portfolio</string>
+    </property>
+    <addaction name="actionPortfolio"/>
+   </widget>
+   <addaction name="menuInstrument"/>
+   <addaction name="menuTrade"/>
+   <addaction name="menuOrder"/>
+   <addaction name="menuPortfolio"/>
+   <addaction name="menuRisk"/>
+   <addaction name="menuVolatility"/>
+   <addaction name="menuStrategy"/>
+   <addaction name="menuSetting"/>
+  </widget>
+  <action name="actionViewer">
+   <property name="text">
+    <string>Viewer</string>
+   </property>
+  </action>
+  <action name="actionTradeList">
+   <property name="text">
+    <string>TradeList</string>
+   </property>
+  </action>
+  <action name="actionOrderList">
+   <property name="text">
+    <string>Order List</string>
+   </property>
+  </action>
+  <action name="actionTradingPage">
+   <property name="text">
+    <string>TradingPage</string>
+   </property>
+  </action>
+  <action name="actionPortfolio">
+   <property name="text">
+    <string>Portfolio</string>
+   </property>
+  </action>
+  <action name="actionRisk">
+   <property name="text">
+    <string>Risk</string>
+   </property>
+  </action>
+  <action name="actionWingCurve">
+   <property name="text">
+    <string>Wing Curve</string>
+   </property>
+  </action>
+  <action name="actionVolatilityManager">
+   <property name="text">
+    <string>Volatility Manager</string>
+   </property>
+  </action>
+  <action name="actionStrategyManager">
+   <property name="text">
+    <string>Strategy Manager</string>
+   </property>
+  </action>
+  <action name="actionVolatility_Snapshot">
+   <property name="text">
+    <string>Volatility Snapshot</string>
+   </property>
+  </action>
+  <action name="actionTradingControl">
+   <property name="text">
+    <string>TradingControl</string>
+   </property>
+  </action>
+  <action name="actionVolatility_His">
+   <property name="text">
+    <string>历史曲线</string>
+   </property>
+  </action>
+  <action name="actionVolatility_Snapshot_2">
+   <property name="text">
+    <string>Volatility Snapshot</string>
+   </property>
+  </action>
+  <action name="actionZero_coupon_yield_curves">
+   <property name="text">
+    <string>收益率曲线设置</string>
+   </property>
+  </action>
+  <action name="actionStop_Button">
+   <property name="text">
+    <string>Stop Button</string>
+   </property>
+  </action>
+  <action name="actionRecord_Dialog_Positions">
+   <property name="text">
+    <string>存储布局</string>
+   </property>
+  </action>
+  <action name="actionRecover_Dialog_Positions">
+   <property name="text">
+    <string>恢复布局</string>
+   </property>
+  </action>
+  <action name="actionOrderPanel">
+   <property name="text">
+    <string>OrderPanel</string>
+   </property>
+  </action>
+  <action name="actionQuote_Request_Window">
+   <property name="text">
+    <string>Quote Request Window</string>
+   </property>
+  </action>
+  <action name="actionContractWindow">
+   <property name="text">
+    <string>ContractWindow</string>
+   </property>
+  </action>
+  <action name="actionSound_Mode_Switch">
+   <property name="text">
+    <string>声音设置</string>
+   </property>
+  </action>
+  <action name="actionAuto_Position_Check">
+   <property name="text">
+    <string>自动持仓检查</string>
+   </property>
+  </action>
+  <action name="actionUpdate_Position">
+   <property name="text">
+    <string>补持仓</string>
+   </property>
+  </action>
+  <action name="actionAbnormal_Notice_Window">
+   <property name="text">
+    <string>异常提示</string>
+   </property>
+  </action>
+  <action name="actionExpirySetting">
+   <property name="text">
+    <string>期限参数设置</string>
+   </property>
+  </action>
+  <action name="actionStatisticWindow">
+   <property name="text">
+    <string>统计窗口</string>
+   </property>
+  </action>
+  <action name="actionExec_List">
+   <property name="text">
+    <string>Exec List</string>
+   </property>
+  </action>
+  <action name="actionBatch_Exec_Window">
+   <property name="text">
+    <string>批量行弃权</string>
+   </property>
+  </action>
+  <action name="actionRiskMatrix">
+   <property name="text">
+    <string>损益矩阵</string>
+   </property>
+  </action>
+  <action name="actionLighteningOrderPanel">
+   <property name="text">
+    <string>点价下单</string>
+   </property>
+  </action>
+  <action name="actionAutoTimingStop">
+   <property name="text">
+    <string>定时停策略</string>
+   </property>
+  </action>
+  <action name="actionOutputLog">
+   <property name="text">
+    <string>生成日志</string>
+   </property>
+  </action>
+  <action name="actionBatchOrder">
+   <property name="text">
+    <string>BatchOrder</string>
+   </property>
+  </action>
+  <action name="actionVolatilityHis_Group">
+   <property name="text">
+    <string>VolatilityHis Group</string>
+   </property>
+  </action>
+  <action name="actionBackup_Volatility">
+   <property name="text">
+    <string>Backup Volatility</string>
+   </property>
+  </action>
+  <action name="actionQuote_List">
+   <property name="text">
+    <string>Quote List</string>
+   </property>
+  </action>
+  <action name="actionQuotePanel">
+   <property name="text">
+    <string>QuotePanel</string>
+   </property>
+  </action>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="OptionMMClient.qrc"/>
+ </resources>
+ <connections/>
+</ui>

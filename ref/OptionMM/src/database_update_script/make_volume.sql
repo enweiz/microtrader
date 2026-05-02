@@ -1,0 +1,11 @@
+alter table instrument add column order_spread_ratio       DOUBLE  default 1;
+alter table instrument add column far_thresh               DOUBLE  default 0;
+alter table instrument add column near_thresh              DOUBLE  default 0;
+alter table instrument add column order_min_lots           NUMERIC default 0;
+alter table instrument add column order_lots               NUMERIC default 0;
+alter table instrument add column make_volume_total_volume NUMERIC default 0;
+alter table instrument add column make_volume_long_position   NUMERIC default 0;
+alter table instrument add column make_volume_short_position  NUMERIC default 0;
+alter table instrument add column make_volume_trade_percent   DOUBLE  default 0;
+alter table instrument add column make_volume_spread_pnl      DOUBLE  default 0;
+alter table instrument add column make_volume_penalty_pnl     DOUBLE  default 0;

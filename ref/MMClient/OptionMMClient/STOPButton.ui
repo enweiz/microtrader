@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>StopButtonClass</class>
+ <widget class="QDialog" name="StopButtonClass">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>140</width>
+    <height>140</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>140</width>
+    <height>140</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>140</width>
+    <height>140</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>STOP!</string>
+  </property>
+  <widget class="QToolButton" name="stopButton">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>121</width>
+     <height>121</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>STOP</string>
+   </property>
+   <property name="icon">
+    <iconset resource="OptionMMClient.qrc">
+     <normaloff>:/Icon/STOP.png</normaloff>
+     <normalon>:/Icon/STOP.png</normalon>
+     <activeoff>:/Icon/STOP.png</activeoff>
+     <activeon>:/Icon/STOP.png</activeon>
+     <selectedoff>:/Icon/STOP.png</selectedoff>
+     <selectedon>:/Icon/STOP.png</selectedon>:/Icon/STOP.png</iconset>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>110</width>
+     <height>110</height>
+    </size>
+   </property>
+  </widget>
+ </widget>
+ <resources>
+  <include location="OptionMMClient.qrc"/>
+ </resources>
+ <connections/>
+</ui>

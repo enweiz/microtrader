@@ -1,0 +1,91 @@
+{
+  "strategy": {
+    "logger_name": "Strategy"
+  },
+  "message": {
+    "address": "failover:(tcp://10.101.237.131:61616)?useAsyncSend=true",
+    "server_publish_topic_name": "SERVER_SIDE_PUBLISH_DEV",
+    "client_demand_queue_name": "CLIENT_SIDE_DEMAND_DEV"
+  },
+  "database": {
+    "database_file_name": "OptionMM.db",
+    "redis_host": "127.0.0.1",
+    "redis_port": 6379,
+    "redis_database": 0,
+    "redis_pwd": "redispwd"
+  },
+  "risk": {
+    "calculation_interval": 100,
+    "publish_interval": 2000,
+    "future_mode":  "false"
+  },
+  "order/quote": {
+    "outstanding_position_threshold": 0
+  },
+  "option_pricing_utility": {
+    "holiday_weight": 1.0
+  },
+  "common":{
+      "stop_mm_day": 9
+  },
+  "future_obligation": [
+    {
+      "future_id": "ag2004",
+      "max_tick": 6,
+      "min_volume": 15
+    },
+    {
+      "future_id": "ag2006",
+      "max_tick": 6,
+      "min_volume": 15
+    }
+  ],
+  "optimization": {
+    // 是否开启不重复撤单
+    "enable_no_delete_again": "false",
+    // 是否启用平仓开仓转换
+    "enable_close_switch_open": "false",
+    // 是否使用暂停做市
+    "enable_suspend": "false",
+    // 当遇到资金不足、流控等异常情况时的暂停做市时间（ms）
+    "err_suspend_time": 1000,
+    // 当下单后回报信息超时限制(ms)
+    "timeout_upper_limit": 50,
+    // 当下单后回报信息超时时，暂停做市时间(ms)
+    "timeout_suspend_time": 1000
+  },
+  "log_level": {
+    "PersistenceService": 0,
+    "OrderService": 0,
+    "StrategyLogService":0
+  },
+  // 绑核相关
+  "cpu_affinity": {
+    // marketdata service 绑核配置
+    "md_service": -1,
+    // order service 绑核配置
+    "order_service": -1,
+    "strategy_service":[-1]
+  },
+  "persist": {
+    "enable": "false",
+    "listen_addr": "127.0.0.1",
+    "listen_port": 9020,
+    "tcp_dir": "OMMPERSIST",
+    "name": "OMMPERSIST"
+  },
+  // 流控报警
+  "speed_alarm": {
+      "enable": "false",
+      // 统计时间间隔（s）
+      "time_interval": 60,
+      // 允许的最大报撤单速度
+      "max_speed":6000,
+      // 连续超过报警阈值的周期数上限
+      "succession_limit": 10
+  },
+  "enable_switch": {
+      // 所有deleted返回中，error message不为空时，retry++
+    "deleted_err_retry": "true"
+  }
+}

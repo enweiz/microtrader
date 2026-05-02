@@ -1,0 +1,354 @@
+#include <math.h>
+
+#include "EnhancedWingCurveVCSC.h"
+#include "OptionPricingUtility.h"
+#include "MarketDataService.h"
+#include "DatabaseManager.h"
+
+using namespace std;
+
+EnhancedWingCurveVCSC::EnhancedWingCurveVCSC(DatabaseVolatilityCurve databaseVolCurve_):
+    VolatilityCurveBase(databaseVolCurve_),
+	WingCurveBase(databaseVolCurve_)
+{
+    if (!log4cplus::Logger::exists("EnhancedWingCurveVCSC"))
+    {
+        initializeLogger("EnhancedWingCurveVCSC", 200 * (1 << 20), 20);
+    }
+    _logger = log4cplus::Logger::getInstance("EnhancedWingCurveVCSC");
+	setParameters(databaseVolCurve_.parameters);
+}
+
+EnhancedWingCurveVCSC::EnhancedWingCurveVCSC(std::string name_, ExchangeId exchangeId_, std::string underlyingId_, ExpiryDateType expDate_, double minSigma_, double maxSigma_, double minSpot_, double maxSpot_) :
+	VolatilityCurveBase(name_, exchangeId_, underlyingId_, expDate_, minSigma_, maxSigma_, minSpot_, maxSpot_, CURVE_TYPE_ENHANCED_WING_CURVE_VCSC),
+	WingCurveBase(name_, exchangeId_, underlyingId_, expDate_, minSigma_, maxSigma_, minSpot_, maxSpot_, CURVE_TYPE_ENHANCED_WING_CURVE_VCSC)
+{
+    if (!log4cplus::Logger::exists("EnhancedWingCurveVCSC"))
+    {
+        initializeLogger("EnhancedWingCurveVCSC", 200 * (1 << 20), 20);
+    }
+    _logger = log4cplus::Logger::getInstance("EnhancedWingCurveVCSC");
+}
+
+double EnhancedWingCurveVCSC::getAi(double strike)
+{
+	auto lnX = log(strike / _futureReferencePrice);
+	if ((lnX <= 0.0) && (lnX > _dc))
+		return lnX;
+	else if ((lnX > 0.0) && (lnX <= _uc))
+		return lnX;
+	else if ((lnX <= _dc) && (lnX > _dc * (1.0 + _dsm)))
+		return lnX + (-0.5*_dc + lnX * (1.0 - 0.5*lnX / _dc)) / _dsm;
+	else if (lnX <= _dc * (1.0 + _dsm))
+		return 0.5*_dc*(2.0 + _dsm);
+	else if ((lnX > _uc) && (lnX <= _uc * (1.0 + _usm)))
+		return lnX + (-0.5*_uc + lnX * (1.0 - 0.5*lnX / _uc)) / _usm;
+	else if (lnX > _uc * (1.0 + _usm))
+		return 0.5*_uc*(2.0 + _usm);
+	return (numeric_limits<double>::min)();
+}
+
+double EnhancedWingCurveVCSC::getBi(double strike)
+{
+	auto lnX = log(strike / _futureReferencePrice);
+	if ((lnX <= 0.0) && (lnX > _dc))
+		return _pc * lnX*lnX;
+	else if ((lnX > 0.0) && (lnX <= _uc))
+		return _cc * lnX*lnX;
+	else if ((lnX <= _dc) && (lnX > _dc * (1.0 + _dsm)))
+		return -_pc * _dc*_dc + 2.0*_pc*_dc*lnX
+		+ (0.5*_dc*_kdown - _pc * _dc*_dc + lnX * (2.0*_pc*_dc - _kdown + lnX * (0.5*_kdown / _dc - _pc))) / _dsm;
+	else if (lnX <= _dc * (1.0 + _dsm))
+		return -_dc * _kdown + _kdown * lnX + _pc * _dc*_dc + _dsm * (-0.5*_dc*_kdown + _pc * _dc*_dc);
+	else if ((lnX > _uc) && (lnX <= _uc * (1.0 + _usm)))
+		return -_cc * _uc*_uc + 2.0*_cc*_uc*lnX
+		+ (0.5*_uc*_kup - _cc * _uc*_uc + lnX * (2.0*_cc*_uc - _kup + lnX * (0.5*_kup / _uc - _cc))) / _usm;
+	else if (lnX > _uc * (1.0 + _usm))
+		return -_uc * _kup + _kup * lnX + _cc * _uc*_uc + _usm * (-0.5*_uc*_kup + _cc * _uc*_uc);
+	return (numeric_limits<double>::min)();
+}
+
+void EnhancedWingCurveVCSC::fillInputData()
+{
+	if (!InstrumentManager::getInstance().isReady())
+	{
+		LOG4CPLUS_ERROR(_logger, "不拟合曲线！Instrument Manager is not Ready!");
+		return;
+	}
+	if (_putInstruments.size() < 1)
+	{
+		/* LOG4CPLUS_ERROR(_logger, "不拟合曲线！因为没有数据！");*/
+		return;
+	}
+	_fitInputData.clear();
+	int numOfNonzeroVega = 0;
+
+	//string debugStr;
+	//debugStr += "计算vega：";
+	
+	// 先遍历put
+	for (auto pInstrument : _putInstruments)
+	{
+		bool putValidFlag = false;
+		bool callValidFlag = false;
+		Instrument& putInstrument = *pInstrument;
+		double putX = OptionPricingUtility::getX(putInstrument);
+		double putBidSigma, putAskSigma, callBidSigma, callAskSigma;
+		vector<double> sigmaVec;
+		if (!putInstrument.isDeleted && !putInstrument.isExcludeFromCurveFitting && !putInstrument.isResponding)
+		{
+			putValidFlag = true;
+			if (putInstrument.bid1VolumeOnMarket == 0 || putInstrument.bidImpliedVolatility < 0.0)
+			{
+				putBidSigma = 0;
+			}
+			else
+			{
+				putBidSigma = putInstrument.bidImpliedVolatility;
+			}
+			sigmaVec.push_back(putBidSigma);
+			if (putInstrument.ask1VolumeOnMarket == 0 || putInstrument.askImpliedVolatility < 0.0)
+			{
+				putAskSigma = numeric_limits<double>::max();
+			}
+			else
+			{
+				putAskSigma = putInstrument.askImpliedVolatility;
+			}
+			sigmaVec.push_back(putAskSigma);
+		}
+		if (putInstrument.pPairInstrument)
+		{
+			Instrument& callInstrument = *(putInstrument.pPairInstrument);
+			if (!callInstrument.isDeleted && !callInstrument.isExcludeFromCurveFitting && !callInstrument.isResponding)
+			{
+				callValidFlag = true;
+				if (callInstrument.bid1VolumeOnMarket == 0 || callInstrument.bidImpliedVolatility < 0.0)
+				{
+					callBidSigma = 0;
+				}
+				else
+				{
+					callBidSigma = callInstrument.bidImpliedVolatility;
+				}
+				sigmaVec.push_back(callBidSigma);
+				if (callInstrument.ask1VolumeOnMarket == 0 || callInstrument.askImpliedVolatility < 0.0)
+				{
+					callAskSigma = numeric_limits<double>::max();
+				}
+				else
+				{
+					callAskSigma = callInstrument.askImpliedVolatility;
+				}
+				sigmaVec.push_back(callAskSigma);
+			}
+		}
+
+		if (sigmaVec.empty()) continue;
+		std::sort(sigmaVec.begin(), sigmaVec.end());
+		double bidSigma, askSigma;
+		if (putValidFlag && callValidFlag)
+		{
+			bidSigma = sigmaVec[1];
+			askSigma = sigmaVec[2];
+		}
+		else
+		{
+			bidSigma = sigmaVec[0];
+			askSigma = sigmaVec[1];
+		}
+
+		//此处可加入根据挂单量加权的逻辑
+		if ((bidSigma == 0 && askSigma == 0)
+			|| askSigma == numeric_limits<double>::max()
+			|| bidSigma == numeric_limits<double>::max())
+			continue;
+
+		//到这里，两个flag至少有一个为true
+		double volatility, vega;
+		if (putValidFlag)
+		{
+			volatility = putInstrument.theoreticalVolatility / (double)DOUBLE_MULTIPLIER;
+			vega = volatility > 0 ? OptionPricingUtility::getVega(putInstrument) : 0.0;
+
+			//debugStr += "S0:" + to_string(OptionPricingUtility::getNarrowS0(putInstrument)) + "_X:" + to_string(OptionPricingUtility::getX(putInstrument))
+			//	+ "_R:" + to_string(OptionPricingUtility::getR(putInstrument)) + "_T:" + to_string(OptionPricingUtility::getT(putInstrument))
+			//	+ "_theoVol:" + to_string(volatility) + "~";
+		}
+		else if(callValidFlag)
+		{
+			Instrument& callInstrument = *(putInstrument.pPairInstrument);
+			volatility = callInstrument.theoreticalVolatility / (double)DOUBLE_MULTIPLIER;
+			vega = volatility > 0 ? OptionPricingUtility::getVega(callInstrument) : 0.0;
+
+			//debugStr += "S0:" + to_string(OptionPricingUtility::getNarrowS0(callInstrument)) + "_X:" + to_string(OptionPricingUtility::getX(callInstrument))
+			//	+ "_R:" + to_string(OptionPricingUtility::getR(callInstrument)) + "_T:" + to_string(OptionPricingUtility::getT(callInstrument))
+			//	+ "_theoVol:" + to_string(volatility) + "~";
+		}
+		else
+		{
+			continue;
+		}
+		VolatilityCurveBase::FitData fitData;
+		fitData.strike = putX;
+		fitData.vega = vega;
+		fitData.sigma = (bidSigma + askSigma) *0.5;
+		if (fitData.vega != 0) numOfNonzeroVega++;
+		_fitInputData.push_back(fitData);
+
+		//debugStr += ";";
+		//LOG4CPLUS_INFO(_logger, "拟合数据：" << debugStr);
+	}
+	if (numOfNonzeroVega == 0)
+	{
+		for (auto& data : _fitInputData) data.vega = 1;
+		/*LOG4CPLUS_INFO(_logger, "曲线" << _name << "权重都为0，改为等权重！");*/
+	}
+}
+
+FittingResult EnhancedWingCurveVCSC::fitCurve()
+{
+	if (_fitInputData.empty())
+	{
+		LOG4CPLUS_DEBUG(_logger, "曲线" << _name << "拟合失败, 没有数据");
+		_successFlag = false;
+		return FittingResult::Failed;
+	}
+
+	double X1 = 0.0, X2 = 0.0, X3 = 0.0, X4 = 0.0, X5 = 0.0;
+	for (auto& data : _fitInputData)
+	{
+		double vegaSquare = data.vega * data.vega;
+		double A = getAi(data.strike);
+		double B = getBi(data.strike);
+
+		X1 += vegaSquare * A*A;
+		X2 += vegaSquare * A;
+		X3 += vegaSquare;
+		X4 += vegaSquare * (B - data.sigma)*A;
+		X5 += vegaSquare * (B - data.sigma);
+	}
+
+	//string inputStr = "";
+	//for (auto&data : _fitInputData)
+	//{
+	//	inputStr += to_string(data.strike) + "," + to_string(data.sigma) + "," + to_string(data.vega) + "~";
+	//}
+
+	if (X3 == 0)
+	{
+		LOG4CPLUS_DEBUG(_logger, "曲线" << _name << "拟合失败, 分母为零");// , data = " << inputStr);
+		_successFlag = false;
+		return FittingResult::Failed;
+	}
+	double newvc = (X1*X5 - X2 * X4) / (X2*X2 - X1 * X3);
+	double newsc = (X3*X4 - X2 * X5) / (X2*X2 - X1 * X3);
+
+	double deltaSCAngle = (atan(newsc) - atan(_sc)) / M_PI * 180.;
+	if (deltaSCAngle > 90.)
+	{
+		deltaSCAngle = 180. - deltaSCAngle;
+	}
+	else if (deltaSCAngle < -90.)
+	{
+		deltaSCAngle = 180. + deltaSCAngle;
+	}
+
+	if (newvc <= _vc * (1.0 + _relativeVCChangeLimit) && newvc >= _vc / (1.0 + _relativeVCChangeLimit)
+		&& deltaSCAngle <= _relativeSCChangeLimit && deltaSCAngle >= -_relativeSCChangeLimit)
+	{
+		_vc = newvc;
+		_sc = newsc;
+		_successFlag = true;
+		return FittingResult::Good;
+	}
+
+	LOG4CPLUS_DEBUG(_logger, "曲线" << _name << "拟合失败, newvc=" << newvc << ", deltaSCAngle=" << deltaSCAngle << ", _vc=" << _vc);// << ", data=" << inputStr);
+
+	_successFlag = false;
+	return FittingResult::Failed;
+}
+
+void EnhancedWingCurveVCSC::setParameters(std::string parameters_)
+{
+	vector<string> params = split(parameters_, INNER_LEVEL_1_DELIMINATOR);
+	for (auto param : params)
+	{
+		vector<string> keyValuePair = split(param, INNER_LEVEL_3_DELIMINATOR);
+		auto key = keyValuePair[0];
+		auto value = stod(keyValuePair[1]);
+		if (key == "dc")
+		{
+			_dc = value;
+		}
+		else if (key == "uc")
+		{
+			_uc = value;
+		}
+		else if (key == "dsm")
+		{
+			_dsm = value;
+		}
+		else if (key == "usm")
+		{
+			_usm = value;
+		}
+		else if (key == "vc")
+		{
+			_vc = value;
+		}
+		else if (key == "sc")
+		{
+			_sc = value;
+		}
+		else if (key == "pc")
+		{
+			_pc = value;
+		}
+		else if (key == "cc")
+		{
+			_cc = value;
+		}
+		else if (key == "kdown")
+		{
+			_kdown = value;
+		}
+		else if (key == "kup")
+		{
+			_kup = value;
+		}
+		else if (key == "relativeVCChangeLimit")
+		{
+			if (value >= 0.0)
+			{
+				_relativeVCChangeLimit = value;
+			}
+		}
+		else if (key == "relativeSCChangeLimit")
+		{
+			if (value >= 0.0)
+			{
+				_relativeSCChangeLimit = value;
+			}
+		}
+	}
+}
+
+std::string EnhancedWingCurveVCSC::getParameters() const
+{
+	stringstream ss;
+	ss << "dc" << INNER_LEVEL_3_DELIMINATOR << _dc << INNER_LEVEL_1_DELIMINATOR
+		<< "uc" << INNER_LEVEL_3_DELIMINATOR << _uc << INNER_LEVEL_1_DELIMINATOR
+		<< "dsm" << INNER_LEVEL_3_DELIMINATOR << _dsm << INNER_LEVEL_1_DELIMINATOR
+		<< "usm" << INNER_LEVEL_3_DELIMINATOR << _usm << INNER_LEVEL_1_DELIMINATOR
+		<< "vc" << INNER_LEVEL_3_DELIMINATOR << _vc << INNER_LEVEL_1_DELIMINATOR
+		<< "sc" << INNER_LEVEL_3_DELIMINATOR << _sc << INNER_LEVEL_1_DELIMINATOR
+		<< "pc" << INNER_LEVEL_3_DELIMINATOR << _pc << INNER_LEVEL_1_DELIMINATOR
+		<< "cc" << INNER_LEVEL_3_DELIMINATOR << _cc << INNER_LEVEL_1_DELIMINATOR
+		<< "kdown" << INNER_LEVEL_3_DELIMINATOR << _kdown << INNER_LEVEL_1_DELIMINATOR
+		<< "kup" << INNER_LEVEL_3_DELIMINATOR << _kup << INNER_LEVEL_1_DELIMINATOR
+		<< "relativeVCChangeLimit" << INNER_LEVEL_3_DELIMINATOR << _relativeVCChangeLimit << INNER_LEVEL_1_DELIMINATOR
+		<< "relativeSCChangeLimit" << INNER_LEVEL_3_DELIMINATOR << _relativeSCChangeLimit << INNER_LEVEL_1_DELIMINATOR
+		<< "successFitFlag" << INNER_LEVEL_3_DELIMINATOR << (_successFlag && _shouldAutoFitCurve);
+	return ss.str();
+}

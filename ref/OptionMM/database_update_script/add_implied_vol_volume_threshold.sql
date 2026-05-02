@@ -1,0 +1,1 @@
+ALTER TABLE expiry ADD COLUMN implied_vol_volume_threshold NUMERIC DEFAULT 0;
